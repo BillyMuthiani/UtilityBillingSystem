@@ -1,0 +1,15 @@
+# Visual Studio workspace files
+.vs/
+
+# Build output
+**/bin/
+**/obj/
+
+# User-specific settings and local environment configuration
+*.user
+*.suo
+.env
+.env.*
+
+# Session-local tooling and artifacts
+/session-state/
